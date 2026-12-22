@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400">
+  <rect width="640" height="400" fill="#0f172a"/>
+  <text x="320" y="42" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">Face Detection &amp; Recognition</text>
+  <text x="320" y="68" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#94a3b8">Verified output illustration — known person recognized, unknown person labelled</text>
+
+  <!-- Known person -->
+  <circle cx="190" cy="190" r="62" fill="#fcd9b8"/>
+  <circle cx="168" cy="178" r="6" fill="#1f2937"/>
+  <circle cx="212" cy="178" r="6" fill="#1f2937"/>
+  <path d="M168 218 Q190 236 212 218" stroke="#1f2937" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <rect x="112" y="112" width="156" height="168" fill="none" stroke="#22c55e" stroke-width="4"/>
+  <rect x="112" y="82" width="190" height="30" fill="#22c55e"/>
+  <text x="120" y="103" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Sample Person (1.00)</text>
+
+  <!-- Unknown person -->
+  <circle cx="460" cy="190" r="62" fill="#e8c39e"/>
+  <circle cx="438" cy="178" r="6" fill="#1f2937"/>
+  <circle cx="482" cy="178" r="6" fill="#1f2937"/>
+  <path d="M438 222 Q460 210 482 222" stroke="#1f2937" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <rect x="382" y="112" width="156" height="168" fill="none" stroke="#ef4444" stroke-width="4"/>
+  <rect x="382" y="82" width="150" height="30" fill="#ef4444"/>
+  <text x="390" y="103" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Unknown (0.13)</text>
+
+  <text x="320" y="335" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#e2e8f0">OpenCV YuNet detection + SFace embeddings + cosine similarity</text>
+  <text x="320" y="362" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#94a3b8">Syntecxhub Internship · Artificial Intelligence · Task 3 · Project 1</text>
+</svg>

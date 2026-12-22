@@ -1,0 +1,18 @@
+# Downloaded automatically on first run (SFace model is ~37 MB)
+models/*.onnx
+
+# Personal face data - never upload real people's embeddings/photos
+data/*.npz
+data/registered_people.json
+dataset/known_faces/*/
+!dataset/known_faces/README.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated results (keep the demo image in docs/)
+output/*
+!output/.gitkeep
